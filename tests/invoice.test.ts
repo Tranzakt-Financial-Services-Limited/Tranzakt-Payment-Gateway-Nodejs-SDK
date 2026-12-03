@@ -59,7 +59,6 @@ describe("InvoiceService", () => {
 
   const mockInvoiceData: CreateInvoiceProps = {
     collectionId: "col-001",
-    title: "Test Invoice",
     payerName: "John Doe",
     payerEmail: "john@example.com",
     payerPhoneNumber: "1234567890",
@@ -228,7 +227,6 @@ describe("InvoiceService", () => {
 
       const minimalInvoiceData: CreateInvoiceProps = {
         collectionId: "col-001",
-        title: "Test Invoice",
         payerName: "John Doe",
         payerEmail: "john@example.com",
         payerPhoneNumber: "1234567890",
