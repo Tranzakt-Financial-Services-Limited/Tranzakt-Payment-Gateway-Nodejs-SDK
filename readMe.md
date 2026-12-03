@@ -144,6 +144,8 @@ All parameters are optional.
 
 #### Create Invoice
 
+> The invoice title is taken from the collection's name. `title` is no longer part of the request. Sending it does no harm, it is ignored.
+
 ```typescript
 const response = await tranzakt.createInvoice({
   // Required fields
@@ -151,7 +153,6 @@ const response = await tranzakt.createInvoice({
   payerEmail: "john.doe@example.com",
   payerName: "John Doe",
   payerPhoneNumber: "07078955432",
-  title: "Invoice Title",
 
   // Optional/Conditional fields
   amount: 40000, // Required if collection has no fixed amount
